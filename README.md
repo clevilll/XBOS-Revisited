@@ -66,16 +66,19 @@ pip install numpy pandas scikit-learn
 
 ```python
 import pandas as pd
-from xbos import XBOS
+from m_xbos import mXBOS
 
 X = pd.DataFrame({
     'feature_1': [1, 2, 3, 4, 100],
     'feature_2': [2, 3, 4, 5, 90]
 })
 
-model = XBOS(n_clusters=2, effectiveness=500, max_iter=2)
+model = mXBOS(n_clusters=2, effectiveness=500, max_iter=2)
+
 scores = model.fit_predict(X)
 anomaly_scores = -scores
+
+print(anomaly_scores)
 ```
 
 The original interface expects a numerical Pandas DataFrame. `fit_predict()` returns scores, not binary labels.
