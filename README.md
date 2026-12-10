@@ -80,7 +80,7 @@ anomaly_scores = -scores
 
 print(anomaly_scores)
 ```
-
+The score inversion (`anomaly_scores = -scores`) is preserved to follow the conventional outlier detection scoring direction: higher scores indicate more anomalous observations, consistent with PyOD.
 The original interface expects a numerical Pandas DataFrame. `fit_predict()` returns scores, not binary labels.
 
 | Parameter | Default | Description |
