@@ -61,9 +61,17 @@ The following approaches are considered for comparative evaluation:
 
 Evaluation metrics include AUROC, Average Precision (AP), TP@K, Precision@K, F1@K, and execution time.
 
-## AI-Assisted Development
+## AI-Assisted Programming and Research Transparency
 
-Generative AI tools were used to assist with identifying potential computational bottlenecks, optimizing clustering configurations, vectorizing operations, debugging, and developing reproducible experimental notebooks.
+This project follows a human-led, AI-assisted software development approach to revisit and optimize the original XBOS implementation.
+
+Generative AI was used as a supplementary programming and prototyping tool to investigate implementation flaws, identify computational bottlenecks in K-Means clustering and anomaly scoring, and propose minimal, targeted code modifications while preserving the original cross-interaction scoring principles.
+
+The development process involved examining the original XBOS implementation, reviewing discussions with the original developer, and conducting comparative experiments.
+
+Detailed information regarding AI tools, LLM versions, access dates, prompts, code modifications, and validation procedures is documented in [AI_USAGE.md](./AI_USAGE.md).
+
+All methodological decisions, implementation validation, and scientific claims remain the responsibility of the project maintainer.
 
 Relevant prompts, LLM model information, generated code modifications, and validation procedures will be documented.
 
