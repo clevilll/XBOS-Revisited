@@ -1,6 +1,6 @@
 # XBOS Revisited — m-XBOS
 
-**<ins>M</ins>odified <ins>X</ins>-Interaction-<ins>B</ins>ased <ins>O</ins>utlier <ins>S</ins>core** (X denotes cross-interaction)
+**<ins>M</ins>odified Cross (X)-Interaction-<ins>B</ins>ased <ins>O</ins>utlier <ins>S</ins>core**: A reproducible and computationally optimized implementation of the original Cross-Interaction-Based Outlier Score (XBOS), investigating clustering performance, vectorized scoring, and reproducible anomaly detection benchmarks.
 
 ## What is m-XBOS?
 
