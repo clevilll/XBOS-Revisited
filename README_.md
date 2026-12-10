@@ -86,9 +86,43 @@ The original interface expects a numerical Pandas DataFrame. `fit_predict()` ret
 | `effectiveness` | 500 | Distance-based interaction decay parameter |
 | `max_iter` | 2 | Maximum K-Means iterations |
 
+## Research Motivation
+
+The original XBOS implementation provides a compact proof of concept. However, opportunities exist to investigate and improve:
+
+- K-Means clustering performance.
+- Computational bottlenecks in cluster-interaction calculations.
+- Observation-level scoring efficiency.
+- Numerical robustness and edge-case handling.
+- Experimental reproducibility.
+- Computational scalability.
+
+## Key Features
+
+- Optimized Python implementation.
+- Investigation of clustering performance.
+- Vectorized cluster-interaction and anomaly scoring.
+- Configurable clustering parameters.
+- Reproducible experimental notebooks.
+- Comparative anomaly detection benchmarks.
+- Transparent AI-assisted development.
+
+## Original XBOS vs. m-XBOS
+
+| Component | Original XBOS | m-XBOS |
+|---|:---:|:---:|
+| Clustering | K-Means | Optimized K-Means configuration |
+| Number of clusters | User-defined | User-defined |
+| Cross-interaction | Original formula | Original formula |
+| Scoring implementation | Original Python PoC | Vectorized scoring |
+| Feature dependency | Independent features | Independent features |
+| Reproducibility | Original PoC | Documented benchmarks and validation |
+| Contribution | Kanatoko (2018) | Implementation optimization and reproducibility |
+
 ## Experimental Evaluation
 
 Initial comparative experiments use the [Credit Card Fraud Detection dataset (MLG-ULB)](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud), containing 284,807 transactions, 30 numerical input features and 492 fraud labels (approximately 0.173%). Labels are excluded from model fitting and used for evaluation.
+
 The following approaches are considered for comparative evaluation:
 
 - Original XBOS
@@ -98,6 +132,9 @@ The following approaches are considered for comparative evaluation:
 - m-HBOS
 - Isolation Forest
 - Other established unsupervised outlier detection algorithms
+
+Evaluation metrics include AUROC, Average Precision (AP), TP@K, Precision@K, F1@K, and execution time.
+
 
 Metrics include AUROC, Average Precision (AP), TP@K, Precision@K, F1@K and execution time. Use identical data, configurations and repeated runs for fair comparisons. Experimental notebooks will be added to the [notebooks](./notebooks/) directory.
 
