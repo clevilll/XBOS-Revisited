@@ -89,8 +89,17 @@ The original interface expects a numerical Pandas DataFrame. `fit_predict()` ret
 ## Experimental Evaluation
 
 Initial comparative experiments use the [Credit Card Fraud Detection dataset (MLG-ULB)](https://www.kaggle.com/datasets/mlg-ulb/creditcardfraud), containing 284,807 transactions, 30 numerical input features and 492 fraud labels (approximately 0.173%). Labels are excluded from model fitting and used for evaluation.
+The following approaches are considered for comparative evaluation:
 
-Planned comparisons include original XBOS, m-XBOS, HBOS (PyOD), HBOS (Kanatoko), and m-HBOS. Metrics include AUROC, Average Precision (AP), TP@K, Precision@K, F1@K and execution time. Use identical data, configurations and repeated runs for fair comparisons. Experimental notebooks will be added to the [notebooks](./notebooks/) directory.
+- Original XBOS
+- m-XBOS
+- HBOS (PyOD)
+- HBOS (Kanatoko)
+- m-HBOS
+- Isolation Forest
+- Other established unsupervised outlier detection algorithms
+
+Metrics include AUROC, Average Precision (AP), TP@K, Precision@K, F1@K and execution time. Use identical data, configurations and repeated runs for fair comparisons. Experimental notebooks will be added to the [notebooks](./notebooks/) directory.
 
 ## AI-Assisted Programming and Research Transparency
 
